@@ -1,6 +1,6 @@
 You can find the original post for this, 100% free along with the contained creatures and more on my patreon: https://www.patreon.com/EldritchDreamCreations/posts/eldritch-dreams-131325622?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link
 
-# Updated as of (11/24/2026) 
+# Updated as of (12/12/2026) 
 You can now directly install to Foundry without needing to download files here. Paste the following into the installation link bar in the foundry module installation window: https://github.com/EldritchDream/eldritch-dream-creations-all-in-one/releases/latest/download/module.json
 
 There are three compendiums, each starts with "EDC"
@@ -10,21 +10,22 @@ There are three compendiums, each starts with "EDC"
 
 
 
-# Whats New (11/24/2026)
+# Whats New (12/12/2026)
 
 * New Creatures:
-    * Charmander (levels -1, 1, 2, 3)
-	* Mortality in Ink
-	* Polkir
-	* Tongue Twister
-	* Voxel Rat
-* New Items:
-    * Interspecies Interest Identifier (3 variants)
-	* Obsidian Ritual Knife (SCP-0034)
-	* Red Queen (weapon)
-	* Spooky Armor
-	* Water Candle (5 variations)
+    * Peeping Eye
+	* Storm Eye
+	* Brass Eye
+	* Dogether
 
+* Caught up on some missing tokens:
+	* Gergoth
+	* Gravedorcus
+	* Legion
+	* Wakwak Tree
+	* Creeper
+	* Mortality In Ink
+	* Voxel Rat
 ### NEW GITHUB LINK
 
 From now on the following link can be pasted into the foundry Installation screen and updates should apply automatically when you update all!
@@ -56,7 +57,8 @@ https://github.com/EldritchDream/eldritch-dream-creations-all-in-one/releases/la
 * Bomber Armor
 * Bounding Scratch
 * Brass Dog Puppet
-* Brass Peeper
+* Brass Eye
+* Brass Peeper (Old Version)
 * Buer
 * Buster Armor
 * Butler / Head Maid Puppet
@@ -72,6 +74,7 @@ https://github.com/EldritchDream/eldritch-dream-creations-all-in-one/releases/la
 * Diplocephalus
 * Discus Lord
 * Dodo Bird
+* Dogether
 * Dracula
 * Ectoplasm
 * Factory Puppet
@@ -117,7 +120,8 @@ https://github.com/EldritchDream/eldritch-dream-creations-all-in-one/releases/la
 * Nominon
 * Nova Skeleton
 * Parade Master
-* Peeping Eye
+* Peeping Eye 
+* Peeping Eye (Old Version)
 * Persephone
 * Plate Lord
 * Police Puppet
@@ -138,6 +142,7 @@ https://github.com/EldritchDream/eldritch-dream-creations-all-in-one/releases/la
 * Spin Devil
 * Spittlebone
 * Stone Rose
+* Storm Eye
 * Strongarm Puppet
 * Thunderstruck Dhuron
 * Tongue Twister
