@@ -14,7 +14,7 @@ There are three compendiums, each starts with "EDC"
 
 * New Creatures:
     * Puppet Master (Nevrodaemon)
-        *Mannequin (Tiny-Huge)
+        * Mannequin (Tiny-Huge)
 	* Zephyr (Chronofiend)
 
 ### NEW GITHUB LINK
