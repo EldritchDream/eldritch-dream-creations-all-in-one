@@ -1,6 +1,6 @@
 You can find the original post for this, 100% free along with the contained creatures and more on my patreon: https://www.patreon.com/EldritchDreamCreations/posts/eldritch-dreams-131325622?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link
 
-# Updated as of (12/12/2026) 
+# Updated as of (12/29/2026) 
 You can now directly install to Foundry without needing to download files here. Paste the following into the installation link bar in the foundry module installation window: https://github.com/EldritchDream/eldritch-dream-creations-all-in-one/releases/latest/download/module.json
 
 There are three compendiums, each starts with "EDC"
@@ -10,22 +10,13 @@ There are three compendiums, each starts with "EDC"
 
 
 
-# Whats New (12/12/2026)
+# Whats New (12/29/2026)
 
 * New Creatures:
-    * Peeping Eye
-	* Storm Eye
-	* Brass Eye
-	* Dogether
+    * Puppet Master (Nevrodaemon)
+        *Mannequin (Tiny-Huge)
+	* Zephyr (Chronofiend)
 
-* Caught up on some missing tokens:
-	* Gergoth
-	* Gravedorcus
-	* Legion
-	* Wakwak Tree
-	* Creeper
-	* Mortality In Ink
-	* Voxel Rat
 ### NEW GITHUB LINK
 
 From now on the following link can be pasted into the foundry Installation screen and updates should apply automatically when you update all!
@@ -126,6 +117,8 @@ https://github.com/EldritchDream/eldritch-dream-creations-all-in-one/releases/la
 * Plate Lord
 * Police Puppet
 * Polkir
+* Puppet Master (Nevrodaemon)
+    *Mannequin (Tiny-Huge)
 * Puwexil
 * Puwexil Lordskull
 * Razor Bat
@@ -158,6 +151,7 @@ https://github.com/EldritchDream/eldritch-dream-creations-all-in-one/releases/la
 * Winged Guard (longbow)
 * Young Blood Dragon
 * Young Blood Dragon (Spellcaster)
+* Zephyr (Chronofiend)
 
 ### Hazards (Alphabetical)
 * Bone Pillar (bludgeoning)
